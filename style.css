@@ -1,0 +1,65 @@
+/* Background */
+.stApp {
+    background: radial-gradient(circle at top, #1a1c2e, #0b0c18);
+    color: #ffffff;
+}
+
+/* Hide Streamlit chrome */
+#MainMenu, footer {visibility: hidden;}
+
+/* Header spacing */
+.header {
+    margin-bottom: 10px;
+}
+
+/* Section title */
+.section-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Card */
+.card {
+    background: rgba(255,255,255,0.06);
+    padding: 22px;
+    border-radius: 18px;
+    backdrop-filter: blur(18px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.45);
+    text-align: center;
+    transition: 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* Metric text */
+.metric {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.metric-label {
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+/* Button */
+.stButton > button {
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ff7a18, #ff3d00);
+    color: white;
+    font-weight: 600;
+    padding: 10px 25px;
+}
+
+.stButton > button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ff7a18;
+}
+
+/* Inputs */
+input {
+    border-radius: 20px !important;
+}
